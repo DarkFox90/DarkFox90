@@ -6,7 +6,7 @@ I am a Computer Science and Systems Engineering student who loves building purpo
 ### 🔍 What I'm up to:
 - Learning and building solid scalable mobile and desktop apps.
 - Exploring information security concepts and learning how to protect software from any kind of malware or vulnerability.
-- Strengthening my foundations on programming, software architecture and team work at university
+- Strengthening my foundations on programming, software architecture and teamwork at university
 
 ### 👷‍♂️ Tech Stack & Tools:
 **Languages:** Java, Python, C++, Kotlin
@@ -16,7 +16,7 @@ I am a Computer Science and Systems Engineering student who loves building purpo
 **Currently Learning:** Programming, Mobile development, IoT, Kotlin, Android Studio
 
 ### 🚩 My Goals:
-- Build a solid foundation on programming and team work
+- Build a solid foundation on programming and teamwork
 - Learn about cybersecurity and how to apply it in software
 - Learn how to combine cybersecurity and AI
 - Graduate from University
