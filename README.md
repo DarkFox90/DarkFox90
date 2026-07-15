@@ -9,9 +9,11 @@ I am a Computer Science and Systems Engineering student who loves building purpo
 - Strengthening my foundations on programming, software architecture and team work at university
 
 ### 👷‍♂️ Tech Stack & Tools:
-**Languages:** Java, Python, C++, Kotlin (currently learning)
+**Languages:** Java, Python, C++, Kotlin
+
 **Tools & Environments:** Git, GitHub, Visual Studio Code, Android Studio
-**Currently Learning:** Programming, Mobile development, IoT
+
+**Currently Learning:** Programming, Mobile development, IoT, Kotlin, Android Studio
 
 ### 🚩 My Goals:
 - Build a solid foundation on programming and team work
